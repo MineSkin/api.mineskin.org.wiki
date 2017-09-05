@@ -1,9 +1,9 @@
-# REST API
-
 MineSkin can be accessed via its RESTful API, located at https://api.mineskin.org.  
 
 
 The following public routes are available: 
+
+# Generation
 
 ## /generate/url 
 - Generates a texture from an image URL   
