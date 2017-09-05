@@ -69,6 +69,7 @@ and they produce the following response on success:
     "nextRequest": 0
 }
 ```  
+(https://mineskin.org/42903)
 
 | Key          | Description                                         |
 | ------------ | --------------------------------------------------- |
