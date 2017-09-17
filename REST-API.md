@@ -5,7 +5,7 @@ The following public routes are available:
 
 # Generation
 
-## /generate/url 
+## POST /generate/url 
 - Generates a texture from an image URL   
 
 Required Parameters
@@ -15,7 +15,7 @@ Required Parameters
 | url         | The URL      | 
 
 
-## /generate/upload
+## POST /generate/upload
 - Generates a texture from an uploaded image  
 
 Required Parameters
@@ -24,7 +24,7 @@ Required Parameters
 | ----------- | ------------ |
 | file        | The File     | 
 
-## /generate/user/:uuid
+## GET /generate/user/:uuid
 - Generates a texture from an existing user  
 
 Required Parameters
