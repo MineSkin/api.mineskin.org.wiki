@@ -2,7 +2,10 @@ MineSkin can be accessed via its RESTful API, located at https://api.mineskin.or
 
 When making requests, please send a custom `User-Agent` header.  
 
-The following public routes are available: 
+### The following info is outdated, [check here for the latest documentation](https://api.mineskin.org/openapi).  
+
+
+
 
 # Generation
 
